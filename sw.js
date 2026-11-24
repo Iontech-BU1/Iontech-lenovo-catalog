@@ -1,5 +1,5 @@
 /* Service worker: lets the website keep working offline (site files + data + product images. Bump SHELL_VERSION when app files change. */
-const SHELL_VERSION = 'shell-v17';
+const SHELL_VERSION = 'shell-v20';
 const DATA_CACHE = 'data-v1';
 const IMG_CACHE = 'img-v1';
 const SHELL = [
