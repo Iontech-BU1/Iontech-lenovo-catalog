@@ -350,6 +350,7 @@ function renderCatalog() {
         ${activeChips.length ? `<div class="chips" style="margin-bottom:12px">${activeChips.join('')}</div>` : ''}
         ${q && otherN ? `<div class="search-note">${otherN} more match${otherN === 1 ? '' : 'es'} for “${esc(q)}” in ${others.map(k => `<a href="#/${k}">${TAB_LABEL[k]}</a> (${counts[k]})`).join(', ')}.</div>` : ''}
         ${list.length ? `<div class="grid ${S.view}">${list.map(card).join('')}</div>`
+          : (!q && !Object.values(S.filters).some(x => x.size) && !all.some(p => inTab(p, S.tab))) ? `<div class="empty"><h3>No ${TAB_LABEL[S.tab].toLowerCase()} models right now</h3><p>Check back after the next price list update.</p></div>`
           : `<div class="empty"><h3>No products found</h3><p>${q ? 'Try a different search term, or ' : ''}clear some filters.</p><button class="btn" id="resetF2">Clear search &amp; filters</button></div>`}
       </section>
     </div>`;

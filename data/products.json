@@ -1,7 +1,7 @@
 {
- "version": "20261124092155",
- "priceListName": "Iontech PL - Lenovo Nov 2026",
- "updatedAt": "2026-11-24",
+ "version": "20261202182016",
+ "priceListName": "Iontech PL - Lenovo Dec 2026",
+ "updatedAt": "2026-12-02",
  "adminPinHash": "b2613e92c6045bb9a608cbaa36a055209fb3c6d2780e42f6778f319917e76163",
  "products": [
   {
@@ -1184,7 +1184,7 @@
    "added": "2026-11-12",
    "order": 6,
    "views": 0,
-   "newArrival": 1
+   "newArrival": 0
   },
   {
    "id": "83V60062PH",
@@ -1354,7 +1354,7 @@
    "added": "2026-11-12",
    "order": 7,
    "views": 0,
-   "newArrival": 2
+   "newArrival": 0
   },
   {
    "id": "83UN0024PH",
@@ -2073,6 +2073,182 @@
    "newArrival": 0
   },
   {
+   "id": "83R0009LPH",
+   "name": "Yoga Slim 7 14ILL11",
+   "images": [
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_11.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT1_09.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_10.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT1_12.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_12.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_13.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT1_10.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_14.png"
+   ],
+   "specs": [
+    [
+     "Processor",
+     "Intel Core Ultra 7 266V, 8C (4P + 4LPE) / 8T, Max Turbo up to 5.0GHz, 12MB Intel Smart Cache"
+    ],
+    [
+     "NPU",
+     "Integrated Intel AI Boost, up to 48 TOPS"
+    ],
+    [
+     "Graphics",
+     "Integrated Intel Arc Graphics 140V"
+    ],
+    [
+     "Memory",
+     "16GB Soldered LPDDR5X-8533, MoP Memory"
+    ],
+    [
+     "Memory Slots",
+     "Memory soldered to systemboard, no slots, dual-channel"
+    ],
+    [
+     "Max Memory",
+     "16GB soldered memory, not upgradable"
+    ],
+    [
+     "Storage",
+     "512GB SSD M.2 2242 PCIe 4.0x4 NVMe"
+    ],
+    [
+     "Storage Slot",
+     "One M.2 2242 PCIe 4.0 x4 slot"
+    ],
+    [
+     "Max Storage Support",
+     "One drive, up to 1TB M.2 2242 SSD"
+    ],
+    [
+     "Card Reader",
+     "No card reader"
+    ],
+    [
+     "Speakers",
+     "4 stereo speakers, 2W x2 (woofers), 2W x2 (tweeters), optimised with Dolby Atmos, Smart Amplifier (AMP)"
+    ],
+    [
+     "Camera",
+     "5.0MP + IR with E-shutter"
+    ],
+    [
+     "Battery",
+     "70Wh"
+    ],
+    [
+     "Display",
+     "14\" WUXGA (1920x1200) OLED 600nits (peak) / 400nits (typical) Glossy, 100% DCI-P3, 100% sRGB, 60Hz, Eyesafe, Dolby Vision, Flicker Free, DisplayHDR True Black 500, X-Rite"
+    ],
+    [
+     "Touchscreen",
+     "None"
+    ],
+    [
+     "Color Calibration",
+     "X-Rite Factory Color Calibration"
+    ],
+    [
+     "Keyboard",
+     "Backlit, English"
+    ],
+    [
+     "Dimensions (WxDxH)",
+     "312 x 221 x 13.9 mm (12.28 x 8.70 x 0.55 inches)"
+    ],
+    [
+     "Weight",
+     "Starting at 1.16 kg (2.56 lbs)"
+    ],
+    [
+     "Case Color",
+     "Seashell"
+    ],
+    [
+     "Operating System",
+     "Windows 11 Home, English"
+    ],
+    [
+     "Bundled Software",
+     "Microsoft 365 Basic + Office Home 2024"
+    ],
+    [
+     "WLAN + Bluetooth",
+     "Wi-Fi 7, 802.11be 2x2 + BT5.4"
+    ],
+    [
+     "Ethernet",
+     "No Onboard Ethernet"
+    ],
+    [
+     "Standard Ports",
+     "3x USB-C (USB 10Gbps), with USB PD 45-65W and DisplayPort 1.4"
+    ],
+    [
+     "Security Chip",
+     "Firmware TPM 2.0 Enabled"
+    ],
+    [
+     "Fingerprint Reader",
+     "No fingerprint reader"
+    ],
+    [
+     "Other Security",
+     "Ultrasonic Human Presence Detection\nE-shutter\nIR camera for Windows Hello (facial recognition)"
+    ],
+    [
+     "Base Warranty",
+     "1-year, Courier or Carry-in"
+    ],
+    [
+     "Included Upgrade",
+     "3Y Premium Care -IPPREM (ESS)"
+    ],
+    [
+     "Bundled Accessories",
+     "Lenovo Yoga Tote Sleeve 14\" (Seashell)"
+    ]
+   ],
+   "upgrade": {
+    "ramInstalled": "16GB LPDDR5X-8533 (soldered)",
+    "ramSlots": 0,
+    "ramSlotsFree": 0,
+    "ramMax": "16GB (not upgradable)",
+    "ssdInstalled": "512GB M.2 2242 PCIe 4.0 NVMe",
+    "ssdSlots": 1,
+    "ssdSlotsFree": 0,
+    "ssdMax": "1TB (one M.2 2242 drive)",
+    "recommendation": "RAM is soldered and cannot be upgraded. The SSD can be replaced with an M.2 2242 PCIe 4.0 NVMe drive up to 1TB."
+   },
+   "cpuBrand": "Intel",
+   "cpu": "Intel Core Ultra 7 266V",
+   "ram": 16,
+   "gpu": "Integrated",
+   "gpuDetail": "Integrated Intel Arc Graphics 140V",
+   "storage": "512GB SSD M.2 2242 PCIe 4.0x4 NVMe",
+   "display": "14\" WUXGA (1920x1200) OLED 600nits (peak) / 400nits (typical) Glossy, 100% DCI-P3, 100% sRGB, 60Hz, Eyesafe, Dolby Vision, Flicker Free, DisplayHDR True Black 500, X-Rite",
+   "datasheetUrl": "",
+   "productUrl": "https://www.lenovo.com/ph/en/search?text=83R0009LPH",
+   "added": "2026-12-02",
+   "views": 0,
+   "mtm": "83R0009LPH",
+   "model": "Yoga Slim 7 14ILL11",
+   "category": "Yoga",
+   "status": "onhand",
+   "eta": "",
+   "quickSpecs": "14\" WUXGA OLED | Ultra 7 266V | 16GB | 512GB | Win11 | Office Home 2024 + M365 Basic | 3Y Premium Care",
+   "color": "Seashell",
+   "srp": 104995,
+   "promoSrp": null,
+   "dp": 89245,
+   "bundle": "Yoga Tote Sleeve 14\"",
+   "order": 12,
+   "newArrival": 4,
+   "psrefUrl": "https://psref.lenovo.com/detail/Yoga_Slim_7_14ILL11?M=83R0009LPH"
+  },
+  {
    "id": "83TC009QPH",
    "mtm": "83TC009QPH",
    "model": "Yoga 7 2-in-1 14IPH11",
@@ -2248,7 +2424,7 @@
     "recommendation": "RAM is soldered and cannot be upgraded. The SSD can be replaced with an M.2 2242 PCIe 4.0 NVMe drive up to 2TB."
    },
    "added": "2026-10-01",
-   "order": 12,
+   "order": 13,
    "views": 0,
    "newArrival": 0
   },
@@ -2428,7 +2604,7 @@
     "recommendation": "Strongly recommended: add an 8GB DDR5-5200 SODIMM for 16GB dual-channel, or replace with 2x 16GB for 32GB. One M.2 2280 slot is free for a second SSD up to 1TB."
    },
    "added": "2026-10-01",
-   "order": 13,
+   "order": 14,
    "views": 0,
    "newArrival": 0
   },
@@ -2608,7 +2784,7 @@
     "recommendation": "Add a matching 16GB DDR5-5600 SODIMM in the free slot for 32GB dual-channel. One M.2 2280 PCIe 4.0 slot is free for a second SSD."
    },
    "added": "2026-10-01",
-   "order": 14,
+   "order": 15,
    "views": 0,
    "newArrival": 0
   },
@@ -2788,7 +2964,7 @@
     "recommendation": "Strongly recommended: add an 8GB DDR5-5600 SODIMM for 16GB dual-channel, or replace with 2x 16GB for 32GB. One M.2 2280 slot is free for a second SSD."
    },
    "added": "2026-10-01",
-   "order": 15,
+   "order": 16,
    "views": 0,
    "newArrival": 0
   },
@@ -2972,711 +3148,7 @@
     "recommendation": "Add a matching 16GB DDR5-5600 SODIMM for 32GB dual-channel. One M.2 2280 slot is free for a second SSD up to 2TB."
    },
    "added": "2026-10-01",
-   "order": 16,
-   "views": 0,
-   "newArrival": 0
-  },
-  {
-   "id": "ZAFR1084PH",
-   "mtm": "ZAFR1084PH",
-   "model": "Idea Tab",
-   "name": "Idea Tab",
-   "category": "Tablet",
-   "status": "tablets",
-   "eta": "",
-   "quickSpecs": "11\" 2.5K | MTD 6300 | 6GB | 128GB | 1Y CCI",
-   "color": "Luna Grey",
-   "srp": 18995,
-   "promoSrp": null,
-   "dp": 17095,
-   "bundle": "Tab Pen",
-   "cpuBrand": "MediaTek",
-   "cpu": "MediaTek Dimensity 6300",
-   "ram": 6,
-   "gpu": "Integrated",
-   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
-   "storage": "128GB UFS 2.2",
-   "display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
-   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab?M=ZAFR1084PH",
-   "datasheetUrl": "",
-   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAFR1084PH",
-   "images": [
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_05.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_06.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_01.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_03.png"
-   ],
-   "specs": [
-    [
-     "Processor",
-     "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)"
-    ],
-    [
-     "Graphics",
-     "Integrated Arm Mali-G57 MC2 GPU"
-    ],
-    [
-     "Memory",
-     "6GB Soldered LPDDR4X"
-    ],
-    [
-     "Storage",
-     "128GB UFS 2.2"
-    ],
-    [
-     "Card Reader",
-     "microSD Card Slot"
-    ],
-    [
-     "Max Storage Support",
-     "128GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
-    ],
-    [
-     "Speakers",
-     "4 speakers, optimized with Dolby Atmos"
-    ],
-    [
-     "Camera",
-     "Front 5.0MP / Rear 8.0MP"
-    ],
-    [
-     "VoiceCall",
-     "No"
-    ],
-    [
-     "Sensors",
-     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
-    ],
-    [
-     "Battery",
-     "7040mAh (Typical)"
-    ],
-    [
-     "Display",
-     "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch"
-    ],
-    [
-     "Touchscreen",
-     "In-cell, 10-point Multi-touch"
-    ],
-    [
-     "Keyboard",
-     "None"
-    ],
-    [
-     "Dimensions (WxDxH)",
-     "254.59 x 166.15 x 6.99 mm (10.02 x 6.54 x 0.28 inches)"
-    ],
-    [
-     "Weight",
-     "480 g ± 10 g (1.06 lbs ± 0.02 lbs)"
-    ],
-    [
-     "Case Color",
-     "Luna Grey"
-    ],
-    [
-     "Operating System",
-     "Android 15 or Later"
-    ],
-    [
-     "WLAN + Bluetooth",
-     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
-    ],
-    [
-     "Location Services",
-     "GPS + GLONASS + Galileo"
-    ],
-    [
-     "Standard Ports",
-     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Headphone / microphone combo jack (3.5mm)\n1x Card slot"
-    ],
-    [
-     "Fingerprint Reader",
-     "No Fingerprint Reader"
-    ],
-    [
-     "Base Warranty",
-     "1-year, Carry-in"
-    ],
-    [
-     "Bundled Accessories",
-     "Lenovo Tab Pen"
-    ],
-    [
-     "Dust and Water Resistant",
-     "IP52"
-    ]
-   ],
-   "upgrade": null,
-   "added": "2026-10-01",
    "order": 17,
-   "views": 0,
-   "newArrival": 0
-  },
-  {
-   "id": "ZAFM0280PH",
-   "mtm": "ZAFM0280PH",
-   "model": "Idea Tab",
-   "name": "Idea Tab",
-   "category": "Tablet",
-   "status": "tablets",
-   "eta": "",
-   "quickSpecs": "11\" 2.5K | MTD 6300 | 8GB | 128GB | 1Y CCI | 5G+ WIFI",
-   "color": "Polar Blue",
-   "srp": 24995,
-   "promoSrp": 22995,
-   "dp": 20695,
-   "bundle": "Folio Keyboard + Tab Pen",
-   "cpuBrand": "MediaTek",
-   "cpu": "MediaTek Dimensity 6300",
-   "ram": 8,
-   "gpu": "Integrated",
-   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
-   "storage": "128GB UFS 2.2",
-   "display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
-   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab?M=ZAFM0280PH",
-   "datasheetUrl": "",
-   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAFM0280PH",
-   "images": [
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_13.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_11.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_14.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_05.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_07.png"
-   ],
-   "specs": [
-    [
-     "Processor",
-     "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)"
-    ],
-    [
-     "Graphics",
-     "Integrated Arm Mali-G57 MC2 GPU"
-    ],
-    [
-     "Memory",
-     "8GB Soldered LPDDR4X"
-    ],
-    [
-     "Storage",
-     "128GB UFS 2.2"
-    ],
-    [
-     "Card Reader",
-     "Nano-SIM & microSD Card Slot"
-    ],
-    [
-     "Max Storage Support",
-     "128GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
-    ],
-    [
-     "Speakers",
-     "4 speakers, optimized with Dolby Atmos"
-    ],
-    [
-     "Camera",
-     "Front 5.0MP / Rear 8.0MP"
-    ],
-    [
-     "VoiceCall",
-     "Voice Call"
-    ],
-    [
-     "Sensors",
-     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
-    ],
-    [
-     "Battery",
-     "7040mAh (Typical)"
-    ],
-    [
-     "Display",
-     "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch"
-    ],
-    [
-     "Touchscreen",
-     "In-cell, 10-point Multi-touch"
-    ],
-    [
-     "Keyboard",
-     "Non-backlit, English (US)"
-    ],
-    [
-     "Dimensions (WxDxH)",
-     "254.59 x 166.15 x 6.99 mm (10.02 x 6.54 x 0.28 inches)"
-    ],
-    [
-     "Weight",
-     "480 g ± 10 g (1.06 lbs ± 0.02 lbs)"
-    ],
-    [
-     "Case Color",
-     "Polar Blue"
-    ],
-    [
-     "Operating System",
-     "Android 15 or Later"
-    ],
-    [
-     "WLAN + Bluetooth",
-     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
-    ],
-    [
-     "WWAN",
-     "5G Sub-6 GHz"
-    ],
-    [
-     "Location Services",
-     "GPS + GLONASS + Galileo + A-GPS"
-    ],
-    [
-     "Standard Ports",
-     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Headphone / microphone combo jack (3.5mm)\n1x Card slot"
-    ],
-    [
-     "Fingerprint Reader",
-     "No Fingerprint Reader"
-    ],
-    [
-     "Base Warranty",
-     "1-year, Carry-in"
-    ],
-    [
-     "Bundled Accessories",
-     "Lenovo Folio Keyboard + Lenovo Tab Pen"
-    ],
-    [
-     "Dust and Water Resistant",
-     "IP52"
-    ]
-   ],
-   "upgrade": null,
-   "added": "2026-10-01",
-   "order": 18,
-   "views": 0,
-   "newArrival": 0
-  },
-  {
-   "id": "ZAFM0245PH",
-   "mtm": "ZAFM0245PH",
-   "model": "Idea Tab",
-   "name": "Idea Tab",
-   "category": "Tablet",
-   "status": "tablets",
-   "eta": "",
-   "quickSpecs": "11\" 2.5K | MTD 6300 | 8GB | 128GB | 1Y CCI | 5G+ WIFI",
-   "color": "Luna Grey",
-   "srp": 24995,
-   "promoSrp": 22995,
-   "dp": 20695,
-   "bundle": "Folio Keyboard + Tab Pen",
-   "cpuBrand": "MediaTek",
-   "cpu": "MediaTek Dimensity 6300",
-   "ram": 8,
-   "gpu": "Integrated",
-   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
-   "storage": "128GB UFS 2.2",
-   "display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
-   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab?M=ZAFM0245PH",
-   "datasheetUrl": "",
-   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAFM0245PH",
-   "images": [
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_05.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_07.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_01.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_03.png"
-   ],
-   "specs": [
-    [
-     "Processor",
-     "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)"
-    ],
-    [
-     "Graphics",
-     "Integrated Arm Mali-G57 MC2 GPU"
-    ],
-    [
-     "Memory",
-     "8GB Soldered LPDDR4X"
-    ],
-    [
-     "Storage",
-     "128GB UFS 2.2"
-    ],
-    [
-     "Card Reader",
-     "Nano-SIM & microSD Card Slot"
-    ],
-    [
-     "Max Storage Support",
-     "128GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
-    ],
-    [
-     "Speakers",
-     "4 speakers, optimized with Dolby Atmos"
-    ],
-    [
-     "Camera",
-     "Front 5.0MP / Rear 8.0MP"
-    ],
-    [
-     "VoiceCall",
-     "Voice Call"
-    ],
-    [
-     "Sensors",
-     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
-    ],
-    [
-     "Battery",
-     "7040mAh (Typical)"
-    ],
-    [
-     "Display",
-     "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch"
-    ],
-    [
-     "Touchscreen",
-     "In-cell, 10-point Multi-touch"
-    ],
-    [
-     "Keyboard",
-     "Non-backlit, English (US)"
-    ],
-    [
-     "Dimensions (WxDxH)",
-     "254.59 x 166.15 x 6.99 mm (10.02 x 6.54 x 0.28 inches)"
-    ],
-    [
-     "Weight",
-     "480 g ± 10 g (1.06 lbs ± 0.02 lbs)"
-    ],
-    [
-     "Case Color",
-     "Luna Grey"
-    ],
-    [
-     "Operating System",
-     "Android 15 or Later"
-    ],
-    [
-     "WLAN + Bluetooth",
-     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
-    ],
-    [
-     "WWAN",
-     "5G Sub-6 GHz"
-    ],
-    [
-     "Location Services",
-     "GPS + GLONASS + Galileo + A-GPS"
-    ],
-    [
-     "Standard Ports",
-     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Headphone / microphone combo jack (3.5mm)\n1x Card slot"
-    ],
-    [
-     "Fingerprint Reader",
-     "No Fingerprint Reader"
-    ],
-    [
-     "Base Warranty",
-     "1-year, Carry-in"
-    ],
-    [
-     "Bundled Accessories",
-     "Lenovo Folio Keyboard + Lenovo Tab Pen"
-    ],
-    [
-     "Dust and Water Resistant",
-     "IP52"
-    ]
-   ],
-   "upgrade": null,
-   "added": "2026-10-01",
-   "order": 19,
-   "views": 0,
-   "newArrival": 0
-  },
-  {
-   "id": "ZAE40017PH",
-   "mtm": "ZAE40017PH",
-   "model": "Idea Tab Pro",
-   "name": "Idea Tab Pro",
-   "category": "Tablet",
-   "status": "tablets",
-   "eta": "",
-   "quickSpecs": "12.7\" 3K | MTD 8300 | 8GB | 256GB | 1Y CCI",
-   "color": "Luna Grey",
-   "srp": 27995,
-   "promoSrp": null,
-   "dp": 25195,
-   "bundle": "Tab Pen Plus",
-   "cpuBrand": "MediaTek",
-   "cpu": "MediaTek Dimensity 8300",
-   "ram": 8,
-   "gpu": "Integrated",
-   "gpuDetail": "Integrated ARM G615 MC5",
-   "storage": "256GB UFS 4.0",
-   "display": "12.7\" 3K (2944x1840) LTPS, IPS 400nits, Glossy, 144Hz, Touch",
-   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab_Pro?M=ZAE40017PH",
-   "datasheetUrl": "",
-   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAE40017PH",
-   "images": [
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT1_04.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT2_01.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT2_02.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT2_04.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT1_03.png"
-   ],
-   "specs": [
-    [
-     "Processor",
-     "MediaTek Dimensity 8300 (8C, 1x A715 @3.35GHz + 3x A715@3.2GHz + 4x A510@2.2GHz)"
-    ],
-    [
-     "Graphics",
-     "Integrated ARM G615 MC5"
-    ],
-    [
-     "Memory",
-     "8GB Soldered LPDDR5X"
-    ],
-    [
-     "Storage",
-     "256GB UFS 4.0"
-    ],
-    [
-     "Card Reader",
-     "microSD Card Slot"
-    ],
-    [
-     "Max Storage Support",
-     "256GB UFS 4.0 on systemboard\nmicroSD card, supports up to 1TB (exFAT)"
-    ],
-    [
-     "Speakers",
-     "4 JBL speakers, optimized with Dolby Atmos"
-    ],
-    [
-     "Camera",
-     "Front 8.0MP / Rear 13.0MP with Flashlight"
-    ],
-    [
-     "VoiceCall",
-     "No"
-    ],
-    [
-     "Sensors",
-     "Accelerometer + Gyroscope sensor\nHall sensor\nRGB sensor"
-    ],
-    [
-     "Battery",
-     "10200mAh (Typical)"
-    ],
-    [
-     "Display",
-     "12.7\" 3K (2944x1840) LTPS, IPS 400nits, Glossy, 144Hz, Touch"
-    ],
-    [
-     "Touchscreen",
-     "In-cell, 10-point Multi-touch"
-    ],
-    [
-     "Keyboard",
-     "None"
-    ],
-    [
-     "Dimensions (WxDxH)",
-     "291.8 x 189.1 x 6.9 mm excluding camera bump (11.49 x 7.44 x 0.27 inches)"
-    ],
-    [
-     "Weight",
-     "Around 620 g (1.37 lbs)"
-    ],
-    [
-     "Case Color",
-     "Luna Grey"
-    ],
-    [
-     "Operating System",
-     "Android 14 or Later"
-    ],
-    [
-     "WLAN + Bluetooth",
-     "Wi-Fi 6E, 802.11ax 2x2 + BT5.3"
-    ],
-    [
-     "Location Services",
-     "GPS + GLONASS + Galileo"
-    ],
-    [
-     "Standard Ports",
-     "1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with charging, DP-Out and audio\n1x microSD card slot\n1x Pogo pin connector (3-point)"
-    ],
-    [
-     "Fingerprint Reader",
-     "Touch Style, Integrated in Power Button"
-    ],
-    [
-     "Base Warranty",
-     "1-year, Carry-in"
-    ],
-    [
-     "Bundled Accessories",
-     "Lenovo Tab Pen Plus"
-    ],
-    [
-     "Dust and Water Resistant",
-     "IP52"
-    ]
-   ],
-   "upgrade": null,
-   "added": "2026-10-01",
-   "order": 20,
-   "views": 0,
-   "newArrival": 0
-  },
-  {
-   "id": "ZAGF0151PH",
-   "mtm": "ZAGF0151PH",
-   "model": "Idea Tab Plus",
-   "name": "Idea Tab Plus",
-   "category": "Tablet",
-   "status": "tablets",
-   "eta": "",
-   "quickSpecs": "12.1\" 2.5K | MTD 6400 | 8GB | 256GB | 1Y CCI",
-   "color": "Luna Grey",
-   "srp": 32995,
-   "promoSrp": 30995,
-   "dp": 27895,
-   "bundle": "Folio Keyboard + Tab Pen + E310 True Wireless Stereo Earbuds",
-   "cpuBrand": "MediaTek",
-   "cpu": "MediaTek Dimensity 6400",
-   "ram": 8,
-   "gpu": "Integrated",
-   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
-   "storage": "256GB UFS 2.2",
-   "display": "12.1\" 2.5K (2560x1600) IPS 600nits (typical) / 800nits (HBM), 96% DCI-P3, 90Hz, Touch",
-   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab_Plus?M=ZAGF0151PH",
-   "datasheetUrl": "",
-   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAGF0151PH",
-   "images": [
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT1_04.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT2_05.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT2_06.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT2_07.png"
-   ],
-   "specs": [
-    [
-     "Processor",
-     "MediaTek Dimensity 6400 (8C, 2x A76 @2.5GHz + 6x A55@2.0GHz)"
-    ],
-    [
-     "Graphics",
-     "Integrated Arm Mali-G57 MC2 GPU"
-    ],
-    [
-     "Memory",
-     "8GB Soldered LPDDR4X"
-    ],
-    [
-     "Storage",
-     "256GB UFS 2.2"
-    ],
-    [
-     "Card Reader",
-     "Nano-SIM & microSD Card Slot"
-    ],
-    [
-     "Max Storage Support",
-     "256GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
-    ],
-    [
-     "Speakers",
-     "4 speakers, optimized with Dolby Atmos"
-    ],
-    [
-     "Camera",
-     "Front 8.0MP / Rear 13.0MP"
-    ],
-    [
-     "VoiceCall",
-     "Voice Call"
-    ],
-    [
-     "Sensors",
-     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
-    ],
-    [
-     "Battery",
-     "10200mAh (Typical)"
-    ],
-    [
-     "Display",
-     "12.1\" 2.5K (2560x1600) IPS 600nits (typical) / 800nits (HBM), 96% DCI-P3, 90Hz, Touch"
-    ],
-    [
-     "Touchscreen",
-     "10-point Multi-touch"
-    ],
-    [
-     "Keyboard",
-     "Non-backlit, English (US)"
-    ],
-    [
-     "Dimensions (WxDxH)",
-     "278.8 x 181.05 x 6.49 mm (10.98 x 7.13 x 0.26 inches)"
-    ],
-    [
-     "Weight",
-     "Around 530 g (1.17 lbs)"
-    ],
-    [
-     "Case Color",
-     "Luna Grey"
-    ],
-    [
-     "Operating System",
-     "Android 15 or Later"
-    ],
-    [
-     "WLAN + Bluetooth",
-     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
-    ],
-    [
-     "WWAN",
-     "5G Sub-6 GHz"
-    ],
-    [
-     "Location Services",
-     "GPS + GLONASS + Galileo + A-GPS"
-    ],
-    [
-     "Standard Ports",
-     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Card slot\n1x Pogo pin connector (3-point)"
-    ],
-    [
-     "Fingerprint Reader",
-     "No Fingerprint Reader"
-    ],
-    [
-     "Base Warranty",
-     "1-year, Carry-in"
-    ],
-    [
-     "Bundled Accessories",
-     "Lenovo Folio Keyboard for Idea Tab Plus + Lenovo Tab Pen + Lenovo E310 True Wireless Stereo Earbuds"
-    ],
-    [
-     "Dust and Water Resistant",
-     "IP52"
-    ]
-   ],
-   "upgrade": null,
-   "added": "2026-10-01",
-   "order": 21,
    "views": 0,
    "newArrival": 0
   },
@@ -3686,13 +3158,13 @@
    "model": "L34W-4C",
    "name": "Lenovo L34W-4C Monitor",
    "category": "Monitor",
-   "status": "incoming",
-   "eta": "Dec W1",
+   "status": "onhand",
+   "eta": "",
    "quickSpecs": "34\" WQHD CURVE | 120Hz | 1ms | 2x HDMI 1x DP | 3Y CCI",
    "color": "Cloud Grey",
-   "srp": 15995,
+   "srp": 16995,
    "promoSrp": null,
-   "dp": 13915,
+   "dp": 14785,
    "bundle": "",
    "cpuBrand": "",
    "cpu": "",
@@ -3841,10 +3313,10 @@
     ]
    ],
    "upgrade": null,
-   "added": "2026-10-01",
-   "order": 22,
+   "added": "2026-12-02",
+   "order": 18,
    "views": 0,
-   "newArrival": 0
+   "newArrival": 1
   },
   {
    "id": "68F6GACBPH",
@@ -3995,13 +3467,13 @@
    "display": "34\" 3440x1440 240Hz",
    "datasheetUrl": "",
    "productUrl": "https://www.lenovo.com/ph/en/search?text=68F6GACBPH",
-   "added": "2026-11-13",
+   "added": "2026-12-02",
    "views": 0,
    "mtm": "68F6GACBPH",
    "model": "Legion 34W-2c",
    "category": "Monitor",
-   "status": "incoming",
-   "eta": "Dec W1",
+   "status": "onhand",
+   "eta": "",
    "quickSpecs": "34\" WQHD CURVE | 240Hz | 0.5ms | AMD FreeSync Premium | 2x HDMI 1x DP | 3Y CCI",
    "color": "Eclipse Black",
    "srp": 21995,
@@ -4009,8 +3481,8 @@
    "dp": 18695,
    "bundle": "",
    "psrefUrl": "https://psref.lenovo.com/detail/Legion_34W_2c_Monitor?M=68F6GACBPH",
-   "order": 23,
-   "newArrival": 0
+   "order": 19,
+   "newArrival": 2
   },
   {
    "id": "68FDKAC6PH",
@@ -4161,13 +3633,13 @@
    "display": "23.8\" 1920x1080 165Hz",
    "datasheetUrl": "",
    "productUrl": "https://www.lenovo.com/ph/en/search?text=68FDKAC6PH",
-   "added": "2026-11-13",
+   "added": "2026-12-02",
    "views": 0,
    "mtm": "68FDKAC6PH",
    "model": "Lenovo L24-4r",
    "category": "Monitor",
-   "status": "incoming",
-   "eta": "Dec W1",
+   "status": "onhand",
+   "eta": "",
    "quickSpecs": "23.8\" FHD | 165Hz | 1ms | 1x HDMI 1x VGA | Speakers | 3Y CCI",
    "color": "Cloud Grey",
    "srp": 6550,
@@ -4175,184 +3647,712 @@
    "dp": 5699,
    "bundle": "",
    "psrefUrl": "https://psref.lenovo.com/detail/Lenovo_L24_4r_Monitor?M=68FDKAC6PH",
-   "order": 24,
-   "newArrival": 0
+   "order": 20,
+   "newArrival": 3
   },
   {
-   "id": "83R0009LPH",
-   "name": "Yoga Slim 7 14ILL11",
+   "id": "ZAFR1084PH",
+   "mtm": "ZAFR1084PH",
+   "model": "Idea Tab",
+   "name": "Idea Tab",
+   "category": "Tablet",
+   "status": "tablets",
+   "eta": "",
+   "quickSpecs": "11\" 2.5K | MTD 6300 | 6GB | 128GB | 1Y CCI",
+   "color": "Luna Grey",
+   "srp": 18995,
+   "promoSrp": null,
+   "dp": 17095,
+   "bundle": "Tab Pen",
+   "cpuBrand": "MediaTek",
+   "cpu": "MediaTek Dimensity 6300",
+   "ram": 6,
+   "gpu": "Integrated",
+   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
+   "storage": "128GB UFS 2.2",
+   "display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
+   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab?M=ZAFR1084PH",
+   "datasheetUrl": "",
+   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAFR1084PH",
    "images": [
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_11.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT1_09.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_10.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT1_12.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_12.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_13.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT1_10.png",
-    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Yoga/Yoga_Slim_7_14ILL11/Compressedimage/Yoga_Slim_7_14ILL11_CT2_14.png"
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_05.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_06.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_01.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_03.png"
    ],
    "specs": [
     [
      "Processor",
-     "Intel Core Ultra 7 266V, 8C (4P + 4LPE) / 8T, Max Turbo up to 5.0GHz, 12MB Intel Smart Cache"
-    ],
-    [
-     "NPU",
-     "Integrated Intel AI Boost, up to 48 TOPS"
+     "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)"
     ],
     [
      "Graphics",
-     "Integrated Intel Arc Graphics 140V"
+     "Integrated Arm Mali-G57 MC2 GPU"
     ],
     [
      "Memory",
-     "16GB Soldered LPDDR5X-8533, MoP Memory"
-    ],
-    [
-     "Memory Slots",
-     "Memory soldered to systemboard, no slots, dual-channel"
-    ],
-    [
-     "Max Memory",
-     "16GB soldered memory, not upgradable"
+     "6GB Soldered LPDDR4X"
     ],
     [
      "Storage",
-     "512GB SSD M.2 2242 PCIe 4.0x4 NVMe"
-    ],
-    [
-     "Storage Slot",
-     "One M.2 2242 PCIe 4.0 x4 slot"
-    ],
-    [
-     "Max Storage Support",
-     "One drive, up to 1TB M.2 2242 SSD"
+     "128GB UFS 2.2"
     ],
     [
      "Card Reader",
-     "No card reader"
+     "microSD Card Slot"
+    ],
+    [
+     "Max Storage Support",
+     "128GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
     ],
     [
      "Speakers",
-     "4 stereo speakers, 2W x2 (woofers), 2W x2 (tweeters), optimised with Dolby Atmos, Smart Amplifier (AMP)"
+     "4 speakers, optimized with Dolby Atmos"
     ],
     [
      "Camera",
-     "5.0MP + IR with E-shutter"
+     "Front 5.0MP / Rear 8.0MP"
+    ],
+    [
+     "VoiceCall",
+     "No"
+    ],
+    [
+     "Sensors",
+     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
     ],
     [
      "Battery",
-     "70Wh"
+     "7040mAh (Typical)"
     ],
     [
      "Display",
-     "14\" WUXGA (1920x1200) OLED 600nits (peak) / 400nits (typical) Glossy, 100% DCI-P3, 100% sRGB, 60Hz, Eyesafe, Dolby Vision, Flicker Free, DisplayHDR True Black 500, X-Rite"
+     "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch"
     ],
     [
      "Touchscreen",
-     "None"
-    ],
-    [
-     "Color Calibration",
-     "X-Rite Factory Color Calibration"
+     "In-cell, 10-point Multi-touch"
     ],
     [
      "Keyboard",
-     "Backlit, English"
+     "None"
     ],
     [
      "Dimensions (WxDxH)",
-     "312 x 221 x 13.9 mm (12.28 x 8.70 x 0.55 inches)"
+     "254.59 x 166.15 x 6.99 mm (10.02 x 6.54 x 0.28 inches)"
     ],
     [
      "Weight",
-     "Starting at 1.16 kg (2.56 lbs)"
+     "480 g ± 10 g (1.06 lbs ± 0.02 lbs)"
     ],
     [
      "Case Color",
-     "Seashell"
+     "Luna Grey"
     ],
     [
      "Operating System",
-     "Windows 11 Home, English"
-    ],
-    [
-     "Bundled Software",
-     "Microsoft 365 Basic + Office Home 2024"
+     "Android 15 or Later"
     ],
     [
      "WLAN + Bluetooth",
-     "Wi-Fi 7, 802.11be 2x2 + BT5.4"
+     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
     ],
     [
-     "Ethernet",
-     "No Onboard Ethernet"
+     "Location Services",
+     "GPS + GLONASS + Galileo"
     ],
     [
      "Standard Ports",
-     "3x USB-C (USB 10Gbps), with USB PD 45-65W and DisplayPort 1.4"
-    ],
-    [
-     "Security Chip",
-     "Firmware TPM 2.0 Enabled"
+     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Headphone / microphone combo jack (3.5mm)\n1x Card slot"
     ],
     [
      "Fingerprint Reader",
-     "No fingerprint reader"
-    ],
-    [
-     "Other Security",
-     "Ultrasonic Human Presence Detection\nE-shutter\nIR camera for Windows Hello (facial recognition)"
+     "No Fingerprint Reader"
     ],
     [
      "Base Warranty",
-     "1-year, Courier or Carry-in"
-    ],
-    [
-     "Included Upgrade",
-     "3Y Premium Care -IPPREM (ESS)"
+     "1-year, Carry-in"
     ],
     [
      "Bundled Accessories",
-     "Lenovo Yoga Tote Sleeve 14\" (Seashell)"
+     "Lenovo Tab Pen"
+    ],
+    [
+     "Dust and Water Resistant",
+     "IP52"
     ]
    ],
-   "upgrade": {
-    "ramInstalled": "16GB LPDDR5X-8533 (soldered)",
-    "ramSlots": 0,
-    "ramSlotsFree": 0,
-    "ramMax": "16GB (not upgradable)",
-    "ssdInstalled": "512GB M.2 2242 PCIe 4.0 NVMe",
-    "ssdSlots": 1,
-    "ssdSlotsFree": 0,
-    "ssdMax": "1TB (one M.2 2242 drive)",
-    "recommendation": "RAM is soldered and cannot be upgraded. The SSD can be replaced with an M.2 2242 PCIe 4.0 NVMe drive up to 1TB."
-   },
-   "cpuBrand": "Intel",
-   "cpu": "Intel Core Ultra 7 266V",
-   "ram": 16,
-   "gpu": "Integrated",
-   "gpuDetail": "Integrated Intel Arc Graphics 140V",
-   "storage": "512GB SSD M.2 2242 PCIe 4.0x4 NVMe",
-   "display": "14\" WUXGA (1920x1200) OLED 600nits (peak) / 400nits (typical) Glossy, 100% DCI-P3, 100% sRGB, 60Hz, Eyesafe, Dolby Vision, Flicker Free, DisplayHDR True Black 500, X-Rite",
-   "datasheetUrl": "",
-   "productUrl": "https://www.lenovo.com/ph/en/search?text=83R0009LPH",
-   "added": "2026-11-13",
+   "upgrade": null,
+   "added": "2026-10-01",
+   "order": 21,
    "views": 0,
-   "mtm": "83R0009LPH",
-   "model": "Yoga Slim 7 14ILL11",
-   "category": "Yoga",
-   "status": "incoming",
-   "eta": "Dec W1",
-   "quickSpecs": "14\" WUXGA OLED | Ultra 7 266V | 16GB | 512GB | Win11 | Office Home 2024 + M365 Basic | 3Y Premium Care",
-   "color": "Seashell",
-   "srp": 104995,
+   "newArrival": 0
+  },
+  {
+   "id": "ZAFM0280PH",
+   "mtm": "ZAFM0280PH",
+   "model": "Idea Tab",
+   "name": "Idea Tab",
+   "category": "Tablet",
+   "status": "tablets",
+   "eta": "",
+   "quickSpecs": "11\" 2.5K | MTD 6300 | 8GB | 128GB | 1Y CCI | 5G+ WIFI",
+   "color": "Polar Blue",
+   "srp": 24995,
+   "promoSrp": 22995,
+   "dp": 20695,
+   "bundle": "Folio Keyboard + Tab Pen",
+   "cpuBrand": "MediaTek",
+   "cpu": "MediaTek Dimensity 6300",
+   "ram": 8,
+   "gpu": "Integrated",
+   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
+   "storage": "128GB UFS 2.2",
+   "display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
+   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab?M=ZAFM0280PH",
+   "datasheetUrl": "",
+   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAFM0280PH",
+   "images": [
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_13.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_11.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_14.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_05.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_07.png"
+   ],
+   "specs": [
+    [
+     "Processor",
+     "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)"
+    ],
+    [
+     "Graphics",
+     "Integrated Arm Mali-G57 MC2 GPU"
+    ],
+    [
+     "Memory",
+     "8GB Soldered LPDDR4X"
+    ],
+    [
+     "Storage",
+     "128GB UFS 2.2"
+    ],
+    [
+     "Card Reader",
+     "Nano-SIM & microSD Card Slot"
+    ],
+    [
+     "Max Storage Support",
+     "128GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
+    ],
+    [
+     "Speakers",
+     "4 speakers, optimized with Dolby Atmos"
+    ],
+    [
+     "Camera",
+     "Front 5.0MP / Rear 8.0MP"
+    ],
+    [
+     "VoiceCall",
+     "Voice Call"
+    ],
+    [
+     "Sensors",
+     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
+    ],
+    [
+     "Battery",
+     "7040mAh (Typical)"
+    ],
+    [
+     "Display",
+     "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch"
+    ],
+    [
+     "Touchscreen",
+     "In-cell, 10-point Multi-touch"
+    ],
+    [
+     "Keyboard",
+     "Non-backlit, English (US)"
+    ],
+    [
+     "Dimensions (WxDxH)",
+     "254.59 x 166.15 x 6.99 mm (10.02 x 6.54 x 0.28 inches)"
+    ],
+    [
+     "Weight",
+     "480 g ± 10 g (1.06 lbs ± 0.02 lbs)"
+    ],
+    [
+     "Case Color",
+     "Polar Blue"
+    ],
+    [
+     "Operating System",
+     "Android 15 or Later"
+    ],
+    [
+     "WLAN + Bluetooth",
+     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
+    ],
+    [
+     "WWAN",
+     "5G Sub-6 GHz"
+    ],
+    [
+     "Location Services",
+     "GPS + GLONASS + Galileo + A-GPS"
+    ],
+    [
+     "Standard Ports",
+     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Headphone / microphone combo jack (3.5mm)\n1x Card slot"
+    ],
+    [
+     "Fingerprint Reader",
+     "No Fingerprint Reader"
+    ],
+    [
+     "Base Warranty",
+     "1-year, Carry-in"
+    ],
+    [
+     "Bundled Accessories",
+     "Lenovo Folio Keyboard + Lenovo Tab Pen"
+    ],
+    [
+     "Dust and Water Resistant",
+     "IP52"
+    ]
+   ],
+   "upgrade": null,
+   "added": "2026-10-01",
+   "order": 22,
+   "views": 0,
+   "newArrival": 0
+  },
+  {
+   "id": "ZAFM0245PH",
+   "mtm": "ZAFM0245PH",
+   "model": "Idea Tab",
+   "name": "Idea Tab",
+   "category": "Tablet",
+   "status": "tablets",
+   "eta": "",
+   "quickSpecs": "11\" 2.5K | MTD 6300 | 8GB | 128GB | 1Y CCI | 5G+ WIFI",
+   "color": "Luna Grey",
+   "srp": 24995,
+   "promoSrp": 22995,
+   "dp": 20695,
+   "bundle": "Folio Keyboard + Tab Pen",
+   "cpuBrand": "MediaTek",
+   "cpu": "MediaTek Dimensity 6300",
+   "ram": 8,
+   "gpu": "Integrated",
+   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
+   "storage": "128GB UFS 2.2",
+   "display": "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch",
+   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab?M=ZAFM0245PH",
+   "datasheetUrl": "",
+   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAFM0245PH",
+   "images": [
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_05.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT1_07.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_01.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab/Compressedimage/Idea_Tab_CT2_03.png"
+   ],
+   "specs": [
+    [
+     "Processor",
+     "MediaTek Dimensity 6300 (8C, 2x A76 @2.4GHz + 6x A55@2.0GHz)"
+    ],
+    [
+     "Graphics",
+     "Integrated Arm Mali-G57 MC2 GPU"
+    ],
+    [
+     "Memory",
+     "8GB Soldered LPDDR4X"
+    ],
+    [
+     "Storage",
+     "128GB UFS 2.2"
+    ],
+    [
+     "Card Reader",
+     "Nano-SIM & microSD Card Slot"
+    ],
+    [
+     "Max Storage Support",
+     "128GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
+    ],
+    [
+     "Speakers",
+     "4 speakers, optimized with Dolby Atmos"
+    ],
+    [
+     "Camera",
+     "Front 5.0MP / Rear 8.0MP"
+    ],
+    [
+     "VoiceCall",
+     "Voice Call"
+    ],
+    [
+     "Sensors",
+     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
+    ],
+    [
+     "Battery",
+     "7040mAh (Typical)"
+    ],
+    [
+     "Display",
+     "11\" 2.5K (2560x1600) IPS 500nits Anti-fingerprint, 72% NTSC, 90Hz, Touch"
+    ],
+    [
+     "Touchscreen",
+     "In-cell, 10-point Multi-touch"
+    ],
+    [
+     "Keyboard",
+     "Non-backlit, English (US)"
+    ],
+    [
+     "Dimensions (WxDxH)",
+     "254.59 x 166.15 x 6.99 mm (10.02 x 6.54 x 0.28 inches)"
+    ],
+    [
+     "Weight",
+     "480 g ± 10 g (1.06 lbs ± 0.02 lbs)"
+    ],
+    [
+     "Case Color",
+     "Luna Grey"
+    ],
+    [
+     "Operating System",
+     "Android 15 or Later"
+    ],
+    [
+     "WLAN + Bluetooth",
+     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
+    ],
+    [
+     "WWAN",
+     "5G Sub-6 GHz"
+    ],
+    [
+     "Location Services",
+     "GPS + GLONASS + Galileo + A-GPS"
+    ],
+    [
+     "Standard Ports",
+     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Headphone / microphone combo jack (3.5mm)\n1x Card slot"
+    ],
+    [
+     "Fingerprint Reader",
+     "No Fingerprint Reader"
+    ],
+    [
+     "Base Warranty",
+     "1-year, Carry-in"
+    ],
+    [
+     "Bundled Accessories",
+     "Lenovo Folio Keyboard + Lenovo Tab Pen"
+    ],
+    [
+     "Dust and Water Resistant",
+     "IP52"
+    ]
+   ],
+   "upgrade": null,
+   "added": "2026-10-01",
+   "order": 23,
+   "views": 0,
+   "newArrival": 0
+  },
+  {
+   "id": "ZAE40017PH",
+   "mtm": "ZAE40017PH",
+   "model": "Idea Tab Pro",
+   "name": "Idea Tab Pro",
+   "category": "Tablet",
+   "status": "tablets",
+   "eta": "",
+   "quickSpecs": "12.7\" 3K | MTD 8300 | 8GB | 256GB | 1Y CCI",
+   "color": "Luna Grey",
+   "srp": 27995,
    "promoSrp": null,
-   "dp": 89245,
-   "bundle": "Yoga Tote Sleeve 14\"",
+   "dp": 25195,
+   "bundle": "Tab Pen Plus",
+   "cpuBrand": "MediaTek",
+   "cpu": "MediaTek Dimensity 8300",
+   "ram": 8,
+   "gpu": "Integrated",
+   "gpuDetail": "Integrated ARM G615 MC5",
+   "storage": "256GB UFS 4.0",
+   "display": "12.7\" 3K (2944x1840) LTPS, IPS 400nits, Glossy, 144Hz, Touch",
+   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab_Pro?M=ZAE40017PH",
+   "datasheetUrl": "",
+   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAE40017PH",
+   "images": [
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT1_04.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT2_01.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT2_02.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT2_04.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Pro/Compressedimage/Idea_Tab_Pro_CT1_03.png"
+   ],
+   "specs": [
+    [
+     "Processor",
+     "MediaTek Dimensity 8300 (8C, 1x A715 @3.35GHz + 3x A715@3.2GHz + 4x A510@2.2GHz)"
+    ],
+    [
+     "Graphics",
+     "Integrated ARM G615 MC5"
+    ],
+    [
+     "Memory",
+     "8GB Soldered LPDDR5X"
+    ],
+    [
+     "Storage",
+     "256GB UFS 4.0"
+    ],
+    [
+     "Card Reader",
+     "microSD Card Slot"
+    ],
+    [
+     "Max Storage Support",
+     "256GB UFS 4.0 on systemboard\nmicroSD card, supports up to 1TB (exFAT)"
+    ],
+    [
+     "Speakers",
+     "4 JBL speakers, optimized with Dolby Atmos"
+    ],
+    [
+     "Camera",
+     "Front 8.0MP / Rear 13.0MP with Flashlight"
+    ],
+    [
+     "VoiceCall",
+     "No"
+    ],
+    [
+     "Sensors",
+     "Accelerometer + Gyroscope sensor\nHall sensor\nRGB sensor"
+    ],
+    [
+     "Battery",
+     "10200mAh (Typical)"
+    ],
+    [
+     "Display",
+     "12.7\" 3K (2944x1840) LTPS, IPS 400nits, Glossy, 144Hz, Touch"
+    ],
+    [
+     "Touchscreen",
+     "In-cell, 10-point Multi-touch"
+    ],
+    [
+     "Keyboard",
+     "None"
+    ],
+    [
+     "Dimensions (WxDxH)",
+     "291.8 x 189.1 x 6.9 mm excluding camera bump (11.49 x 7.44 x 0.27 inches)"
+    ],
+    [
+     "Weight",
+     "Around 620 g (1.37 lbs)"
+    ],
+    [
+     "Case Color",
+     "Luna Grey"
+    ],
+    [
+     "Operating System",
+     "Android 14 or Later"
+    ],
+    [
+     "WLAN + Bluetooth",
+     "Wi-Fi 6E, 802.11ax 2x2 + BT5.3"
+    ],
+    [
+     "Location Services",
+     "GPS + GLONASS + Galileo"
+    ],
+    [
+     "Standard Ports",
+     "1x USB-C (USB 5Gbps / USB 3.2 Gen 1), with charging, DP-Out and audio\n1x microSD card slot\n1x Pogo pin connector (3-point)"
+    ],
+    [
+     "Fingerprint Reader",
+     "Touch Style, Integrated in Power Button"
+    ],
+    [
+     "Base Warranty",
+     "1-year, Carry-in"
+    ],
+    [
+     "Bundled Accessories",
+     "Lenovo Tab Pen Plus"
+    ],
+    [
+     "Dust and Water Resistant",
+     "IP52"
+    ]
+   ],
+   "upgrade": null,
+   "added": "2026-10-01",
+   "order": 24,
+   "views": 0,
+   "newArrival": 0
+  },
+  {
+   "id": "ZAGF0151PH",
+   "mtm": "ZAGF0151PH",
+   "model": "Idea Tab Plus",
+   "name": "Idea Tab Plus",
+   "category": "Tablet",
+   "status": "tablets",
+   "eta": "",
+   "quickSpecs": "12.1\" 2.5K | MTD 6400 | 8GB | 256GB | 1Y CCI",
+   "color": "Luna Grey",
+   "srp": 32995,
+   "promoSrp": 30995,
+   "dp": 27895,
+   "bundle": "Folio Keyboard + Tab Pen + E310 True Wireless Stereo Earbuds",
+   "cpuBrand": "MediaTek",
+   "cpu": "MediaTek Dimensity 6400",
+   "ram": 8,
+   "gpu": "Integrated",
+   "gpuDetail": "Integrated Arm Mali-G57 MC2 GPU",
+   "storage": "256GB UFS 2.2",
+   "display": "12.1\" 2.5K (2560x1600) IPS 600nits (typical) / 800nits (HBM), 96% DCI-P3, 90Hz, Touch",
+   "psrefUrl": "https://psref.lenovo.com/detail/Idea_Tab_Plus?M=ZAGF0151PH",
+   "datasheetUrl": "",
+   "productUrl": "https://www.lenovo.com/ph/en/search?text=ZAGF0151PH",
+   "images": [
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT1_04.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT2_05.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT2_06.png",
+    "https://psrefstuff.lenovo.com/syspool//Sys/Image/Lenovo_Tablets/Idea_Tab_Plus/Compressedimage/Idea_Tab_Plus_CT2_07.png"
+   ],
+   "specs": [
+    [
+     "Processor",
+     "MediaTek Dimensity 6400 (8C, 2x A76 @2.5GHz + 6x A55@2.0GHz)"
+    ],
+    [
+     "Graphics",
+     "Integrated Arm Mali-G57 MC2 GPU"
+    ],
+    [
+     "Memory",
+     "8GB Soldered LPDDR4X"
+    ],
+    [
+     "Storage",
+     "256GB UFS 2.2"
+    ],
+    [
+     "Card Reader",
+     "Nano-SIM & microSD Card Slot"
+    ],
+    [
+     "Max Storage Support",
+     "256GB UFS 2.2 on systemboard\nmicroSD card, supports up to 2TB (exFAT)"
+    ],
+    [
+     "Speakers",
+     "4 speakers, optimized with Dolby Atmos"
+    ],
+    [
+     "Camera",
+     "Front 8.0MP / Rear 13.0MP"
+    ],
+    [
+     "VoiceCall",
+     "Voice Call"
+    ],
+    [
+     "Sensors",
+     "Accelerometer sensor\nAmbient light sensor (ALS)\nHall sensor"
+    ],
+    [
+     "Battery",
+     "10200mAh (Typical)"
+    ],
+    [
+     "Display",
+     "12.1\" 2.5K (2560x1600) IPS 600nits (typical) / 800nits (HBM), 96% DCI-P3, 90Hz, Touch"
+    ],
+    [
+     "Touchscreen",
+     "10-point Multi-touch"
+    ],
+    [
+     "Keyboard",
+     "Non-backlit, English (US)"
+    ],
+    [
+     "Dimensions (WxDxH)",
+     "278.8 x 181.05 x 6.49 mm (10.98 x 7.13 x 0.26 inches)"
+    ],
+    [
+     "Weight",
+     "Around 530 g (1.17 lbs)"
+    ],
+    [
+     "Case Color",
+     "Luna Grey"
+    ],
+    [
+     "Operating System",
+     "Android 15 or Later"
+    ],
+    [
+     "WLAN + Bluetooth",
+     "Wi-Fi 5, 802.11ac 1x1 + BT5.2"
+    ],
+    [
+     "WWAN",
+     "5G Sub-6 GHz"
+    ],
+    [
+     "Location Services",
+     "GPS + GLONASS + Galileo + A-GPS"
+    ],
+    [
+     "Standard Ports",
+     "1x USB-C (Hi-Speed USB / USB 2.0), with charging\n1x Card slot\n1x Pogo pin connector (3-point)"
+    ],
+    [
+     "Fingerprint Reader",
+     "No Fingerprint Reader"
+    ],
+    [
+     "Base Warranty",
+     "1-year, Carry-in"
+    ],
+    [
+     "Bundled Accessories",
+     "Lenovo Folio Keyboard for Idea Tab Plus + Lenovo Tab Pen + Lenovo E310 True Wireless Stereo Earbuds"
+    ],
+    [
+     "Dust and Water Resistant",
+     "IP52"
+    ]
+   ],
+   "upgrade": null,
+   "added": "2026-10-01",
    "order": 25,
-   "newArrival": 0,
-   "psrefUrl": "https://psref.lenovo.com/detail/Yoga_Slim_7_14ILL11?M=83R0009LPH"
+   "views": 0,
+   "newArrival": 0
   }
  ]
 }
